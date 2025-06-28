@@ -1,0 +1,16 @@
+# CS255 8-2 Journal: Portfolio Submission
+
+Briefly summarize the DriverPass project. Who was the client? What type of system did they want you to design?
+The DriverPass project involved developing a web based platform for a company that provides online driver's education. The client required a fully integrated system where users could sign up for courses, complete practice exams, schedule in person driving sessions, and access learning materials. The system also needed admin and instructor dashboards for managing students and course content.
+
+What did you do particularly well?
+I converted user requirements into clear system features and created user-friendly interfaces. My diagrams illustrated how various parts of the system interacted, such as how a student would log in to take a test and receive a pass or fail result ensuring a clear understanding of system behavior.
+
+If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+I would focus on improving the sequence diagrams. Some of the initial interactions between users and the system I created were too simplified or lacked clear labeling. To improve this, I would include more detailed system responses for each user action to better show the flow and improve clarity.
+
+How did you interpret the user’s needs and implement them into your system design? Why is it so important to consider the user’s needs when designing?
+I understood the user's needs by reviewing the scenarios and use cases provided by the client, then translating them into both functional and non-functional requirements. The user needs are crucial because if a system fails to meet user expectations, it can lead to poor adoption, usability issues, or frequent errors.
+
+How do you approach designing software? What techniques or strategies would you use in the future to analyze and design a system?
+My approach to software design begins with collecting detailed requirements, followed by developing models such as use case diagrams, activity diagrams to visualize the system’s workflow. In the future, I plan to integrate user feedback earlier in the process and apply agile development cycles to continuously refine and improve features.
